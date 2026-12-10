@@ -15,6 +15,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" />
+        {/* Ahrefs Web Analytics. The data-key is the public site ID for ricorsa.com, not a secret. */}
+        <script async src="https://analytics.ahrefs.com/analytics.js" data-key="Fju+fo4cVCQ570hymZq7fw"></script>
       </head>
       <body>{children}</body>
     </html>
